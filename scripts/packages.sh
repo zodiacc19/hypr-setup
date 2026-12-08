@@ -166,7 +166,7 @@ AUR_PKGS=(
   swww
   wallust
   wlogout
-  python-pyprland
+  pyprland-git
   aylurs-gtk-shell
   iio-hyprland-git
   bibata-cursor-theme
